@@ -11,7 +11,7 @@ const Division = () => {
   function handleclick() {
     const no1 = ref1.current.value;
     const no2 = ref2.current.value;
-    const result = Number(no1) + Number(no2);
+    const result = Number(no1) / Number(no2);
       if (Number(no2) === 0) {
             alert("Can't divide by zero");
             return;
